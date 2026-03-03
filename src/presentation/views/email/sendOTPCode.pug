@@ -1,0 +1,16 @@
+extends baseEmail
+
+block emailContent
+
+  h2.title Tu código de verificación
+
+  p Hola,
+
+  p Recibimos una solicitud para verificar tu identidad. Utiliza el siguiente código para completar el proceso:
+
+  .otp-code-container
+    h3.otp-code #{code}
+
+  p El código expirará en 5 minutos por razones de seguridad.
+
+  p Si no fuiste tú quien solicitó este código, puedes ignorar este mensaje con tranquilidad.

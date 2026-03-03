@@ -1,0 +1,19 @@
+extends baseEmail
+
+block emailContent
+
+  h2.title ¡Has sido registrado en la plataforma de Scaffolding!
+
+  p Hola #{names},
+
+  p Has sido registrado en la plataforma de Scaffolding. Para acceder, utiliza las siguientes credenciales:
+
+  .otp-code-container
+    h3.otp-code Correo: #{email}
+    h3.otp-code Contraseña: #{password}
+
+  p Recuerda que, por razones de seguridad, deberás cambiar tu contraseña en tu primer ingreso.
+
+  p Si tienes alguna duda o problema para acceder, no dudes en contactarnos.
+
+  p ¡Esperamos que disfrutes de la experiencia Scaffolding!
